@@ -1,0 +1,186 @@
+:root {
+  /* Premium New Age Palette */
+  --bg-dark: #09090b;
+  /* Zinc 950 - Ultra dark base */
+
+  /* Electric Accents */
+  --primary: #6366f1;
+  /* Indigo 500 */
+  --primary-glow: rgba(99, 102, 241, 0.5);
+  --secondary: #ec4899;
+  /* Pink 500 */
+  --accent: #06b6d4;
+  /* Cyan 500 */
+
+  /* Surfaces */
+  --bg-glass: rgba(20, 20, 30, 0.7);
+  --bg-card: rgba(30, 30, 40, 0.6);
+  --border-light: rgba(255, 255, 255, 0.1);
+
+  /* Text */
+  --text-main: #f8fafc;
+  --text-muted: #94a3b8;
+
+  /* Status */
+  --success: #10b981;
+  --error: #f43f5e;
+
+  /* Global Radius & Spacing */
+  --radius-pill: 9999px;
+  --radius-lg: 16px;
+  --radius-md: 12px;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Outfit', 'Inter', system-ui, sans-serif;
+  background-color: var(--bg-dark);
+  /* Professional Mesh Gradient */
+  background-image:
+    radial-gradient(at 0% 0%, rgba(99, 102, 241, 0.15) 0px, transparent 50%),
+    radial-gradient(at 100% 0%, rgba(236, 72, 153, 0.15) 0px, transparent 50%),
+    radial-gradient(at 100% 100%, rgba(6, 182, 212, 0.15) 0px, transparent 50%),
+    radial-gradient(at 0% 100%, rgba(99, 102, 241, 0.1) 0px, transparent 50%);
+  background-attachment: fixed;
+  color: var(--text-main);
+  line-height: 1.6;
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: var(--text-main);
+}
+
+h1 {
+  font-size: 2.5rem;
+}
+
+h2 {
+  font-size: 2rem;
+}
+
+h3 {
+  font-size: 1.5rem;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* Utilities */
+.container {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+/* Glassmorphism Cards */
+.card {
+  background: var(--bg-card);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-lg);
+  padding: 2rem;
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.3);
+}
+
+.auth-container {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+  /* Multi-color vibrant backdrop */
+  background:
+    radial-gradient(circle at 10% 20%, rgba(236, 72, 153, 0.4) 0%, transparent 40%),
+    /* Pink */
+    radial-gradient(circle at 90% 10%, rgba(34, 211, 238, 0.4) 0%, transparent 40%),
+    /* Cyan */
+    radial-gradient(circle at 50% 80%, rgba(99, 102, 241, 0.4) 0%, transparent 45%),
+    /* Indigo */
+    radial-gradient(circle at 20% 90%, rgba(234, 179, 8, 0.2) 0%, transparent 30%);
+  /* Gold hint */
+  background-color: var(--bg-dark);
+}
+
+.auth-box {
+  width: 100%;
+  max-width: 420px;
+  /* Glassmorphism with stronger transparency for color bleed */
+  background: rgba(20, 20, 30, 0.4);
+  backdrop-filter: blur(30px);
+  -webkit-backdrop-filter: blur(30px);
+  padding: 3rem;
+  border-radius: 24px;
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+  position: relative;
+  z-index: 10;
+
+  /* Gradient Border Trick */
+  border: 2px solid transparent;
+  /* Set border width */
+  background-clip: padding-box, border-box;
+  /* Clip background to padding/border */
+  background-image:
+    linear-gradient(rgba(20, 20, 30, 0.8), rgba(20, 20, 30, 0.8)),
+    /* Inner content background */
+    linear-gradient(135deg, #ec4899, #6366f1, #06b6d4);
+  /* Border Gradient: Pink->Indigo->Cyan */
+}
+
+/* Inputs */
+input {
+  background: rgba(0, 0, 0, 0.3);
+  border: 1px solid var(--border-light);
+  color: white;
+  padding: 1rem 1.25rem;
+  border-radius: var(--radius-md);
+  width: 100%;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+}
+
+input:focus {
+  outline: none;
+  border-color: var(--primary);
+  box-shadow: 0 0 0 4px rgba(99, 102, 241, 0.2);
+  background: rgba(0, 0, 0, 0.5);
+}
+
+/* Buttons */
+button {
+  background: linear-gradient(135deg, var(--primary), #8b5cf6);
+  color: white;
+  border: none;
+  padding: 0.85rem 1.5rem;
+  border-radius: var(--radius-md);
+  font-weight: 600;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  box-shadow: 0 4px 15px rgba(99, 102, 241, 0.3);
+}
+
+button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(99, 102, 241, 0.5);
+  filter: brightness(1.2);
+}
+
+button:active {
+  transform: translateY(0);
+}
